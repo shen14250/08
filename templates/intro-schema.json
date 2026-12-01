@@ -1,0 +1,26 @@
+{
+  "_note": "完整结果骨架，不是正式案例答案；所有论断须来自本次材料。",
+  "_comparison_dimensions": ["problem_setting", "method_route", "data_evaluation"],
+  "case_id": "<from /input/case.json>",
+  "status": "success | partial | failed",
+  "status_reason": "<完成范围与状态原因>",
+  "output_contract": {},
+  "introduction": "<可直接进入论文的完整引言与相关工作正文>",
+  "background_gap": {
+    "background": "<具体研究脉络与技术约束>",
+    "gap": "<待解决的具体研究空白>",
+    "derivation": "<由哪些已引文献的哪些缺口推出>"
+  },
+  "related_work_groups": [
+    {
+      "group": "<按问题、方法或技术路线命名>",
+      "dimension": "<本组共同比较维度>",
+      "entries": [{"citation": "<真实引用>", "paraphrase": "<准确转述>", "condition": "<适用条件>", "limitation": "<原文局限或 unknown>"}]
+    }
+  ],
+  "contributions": [{"id": "C1", "claim": "<贡献表述>", "evidence": "<本文方法、图表或结果的具体定位>", "scope": "<适用边界>"}],
+  "citation_map": [{"citation": "<引用标记>", "claim": "<正文对应论断>", "position": "<正文位置>", "match": "direct | partial | mismatch | unverifiable"}],
+  "sources": [{"path": "<实际材料路径>", "how": "<读取或核验方式>"}],
+  "uncertainty": [{"item": "<材料或引用缺口>", "why": "<原因>", "action": "<处置>"}],
+  "change_log": [{"time": "<ISO 时间>", "what": "<改动>", "why": "<原因>"}]
+}
